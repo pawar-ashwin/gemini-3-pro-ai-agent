@@ -38,3 +38,7 @@ To interact with the agent natively and see the complete visual breakdown of its
 adk web --port 8000
 ```
 Then navigate to `http://localhost:8000` in your browser.
+
+## Acknowledgements
+
+This project is modeled after and inspired by the [Gemini 3 Pro Agent Demo](https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/ai-ml/agent-labs/gemini-3-pro-agent-demo) from the official Google Cloud Platform DevRel Demos.
